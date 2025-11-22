@@ -1,0 +1,5 @@
+{
+  "name": "DataMind Analytics",
+  "description": "A professional AI-powered exploratory data analysis (EDA) tool. Upload datasets, visualize trends, and test hypotheses with Gemini AI providing automated insights.",
+  "requestFramePermissions": []
+}
